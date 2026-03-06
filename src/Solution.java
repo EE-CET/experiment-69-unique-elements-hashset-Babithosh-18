@@ -23,7 +23,7 @@ public class Solution {
 
 	for(int num : set){
 
-	System.out.println(num + " ");
+	System.out.print(num + " ");
 
 	}
         
